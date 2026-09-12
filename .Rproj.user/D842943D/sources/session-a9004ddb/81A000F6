@@ -1,0 +1,26 @@
+{
+    "id": "81A000F6",
+    "path": "~/Documents/R packages/GSBCF/R/GSBCF.R",
+    "project_path": "R/GSBCF.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1789240249223.0,
+    "source_on_save": false,
+    "relative_order": 8,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "103,5",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1789240262,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1789240262738,
+    "read_only": false,
+    "read_only_alternatives": []
+}

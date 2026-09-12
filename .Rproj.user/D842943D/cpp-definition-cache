@@ -1,0 +1,2822 @@
+[
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GSBCI.cpp",
+        "file_last_write": 1769223732.0,
+        "definitions": [
+            {
+                "usr": "c:@F@GSBCI#I#I#i#i#i#i#I#I#I#I#I#I#i#b#b#b#b#b#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "GSBCI(Rcpp::NumericVector, Rcpp::NumericVector, const unsigned int, const unsigned int, const unsigned int, const unsigned int, Rcpp::List, Rcpp::List, Rcpp::NumericVector, Rcpp::NumericVector, Rcpp::List, Rcpp::List, const unsigned int, const bool, const bool, const bool, const bool, const bool, int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GSBCI.cpp",
+                "line": 4,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@adj_list_from_R_list#&1I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "adj_list_from_R_list(const Rcpp::List &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GSBCI.cpp",
+                "line": 175,
+                "column": 40,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@set_rng_seed#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "set_rng_seed(int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GSBCI.cpp",
+                "line": 195,
+                "column": 6,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GSBCI.h",
+        "file_last_write": 1762293569.0,
+        "definitions": [],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/Gradients.h",
+        "file_last_write": 1751176808.0,
+        "definitions": [
+            {
+                "usr": "c:@S@Gradients",
+                "kind": 2,
+                "parent_name": "",
+                "name": "Gradients",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/Gradients.h",
+                "line": 15,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@Gradients@F@filter#i#1",
+                "kind": 7,
+                "parent_name": "Gradients",
+                "name": "filter(const unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/Gradients.h",
+                "line": 87,
+                "column": 13,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GraphInfo.h",
+        "file_last_write": 1751002162.0,
+        "definitions": [
+            {
+                "usr": "c:@S@GraphInfo",
+                "kind": 2,
+                "parent_name": "",
+                "name": "GraphInfo",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GraphInfo.h",
+                "line": 10,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@GraphInfo@F@operator=#&1$@S@GraphInfo#",
+                "kind": 7,
+                "parent_name": "GraphInfo",
+                "name": "operator=(const GraphInfo &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GraphInfo.h",
+                "line": 35,
+                "column": 14,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@GraphInfo@F@operator+#&1$@S@GraphInfo#1",
+                "kind": 7,
+                "parent_name": "GraphInfo",
+                "name": "operator+(const GraphInfo &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GraphInfo.h",
+                "line": 45,
+                "column": 13,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@GraphInfo@F@operator+=#&1$@S@GraphInfo#",
+                "kind": 7,
+                "parent_name": "GraphInfo",
+                "name": "operator+=(const GraphInfo &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/GraphInfo.h",
+                "line": 54,
+                "column": 14,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+        "file_last_write": 1752562768.0,
+        "definitions": [
+            {
+                "usr": "c:@S@Vertex",
+                "kind": 2,
+                "parent_name": "",
+                "name": "Vertex",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 30,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST",
+                "kind": 2,
+                "parent_name": "",
+                "name": "OST",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 43,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@numVerts#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "numVerts",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 82,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@numRoots#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "numRoots",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 86,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@getRoots#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "getRoots",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 90,
+                "column": 36,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@isRoot#i#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "isRoot(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 94,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@numChildren#i#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "numChildren(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 98,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@getChild#i#i#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "getChild(unsigned int, unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 102,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@numTest#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "numTest",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 106,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@FT@>1#TgetGraphAttr#I#t0.0#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "getGraphAttr(const int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 142,
+                "column": 5,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@FT@>1#TaddGraphAttr#I#t0.0#v#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "addGraphAttr(int, T)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 150,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@splitIndices#i#i#&$@N@arma@S@Col>#i#S0_#i#",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "splitIndices(unsigned int, unsigned int, arma::uvec &, arma::uvec &, unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 155,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@print#&I#",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "print(int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/OST.h",
+                "line": 203,
+                "column": 8,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.cpp",
+        "file_last_write": 1736024619.0,
+        "definitions": [
+            {
+                "usr": "c:@FT@>2#T#TgroupBy#&1>@N@std@N@__1@ST>2#T#T@vector2>@N@std@N@__1@ST>2#T#T@vector2t0.0>@N@std@N@__1@ST>1#T@allocator1S3_>@N@std@N@__1@ST>1#T@allocator1S2_#&1>@N@std@N@__1@ST>2#T#T@vector2>@N@std@N@__1@ST>2#T#T@vector2t0.1>@N@std@N@__1@ST>1#T@allocator1S9_>@N@std@N@__1@ST>1#T@allocator1S8_#>@N@std@N@__1@ST>1#T@function1FS3_(#S3_#S3_)#>@N@std@N@__1@ST>2#T#T@pair2S1_S7_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "groupBy(const std::vector<std::vector<T>> &, const std::vector<std::vector<G>> &, std::function<T (T, T)>)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.cpp",
+                "line": 5,
+                "column": 69,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@groupBy#&1$@N@arma@S@Mat>#d#&1$@N@arma@S@Mat>#i#$@N@std@N@__1@S@function>#F$@N@arma@S@Row>#d(#S6_#S6_)#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "groupBy(const arma::mat &, const arma::umat &, std::function<arma::rowvec (arma::rowvec, arma::rowvec)>)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.cpp",
+                "line": 57,
+                "column": 23,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@groupBy#&1$@N@arma@S@Mat>#d#&1$@N@arma@S@Mat>#i#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "groupBy(const arma::mat &, const arma::umat &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.cpp",
+                "line": 91,
+                "column": 23,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.h",
+        "file_last_write": 1736024644.0,
+        "definitions": [
+            {
+                "usr": "c:@ST>1#T@VectorHasher",
+                "kind": 2,
+                "parent_name": "",
+                "name": "VectorHasher<T>",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.h",
+                "line": 28,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@ST>1#T@VectorHasher@F@operator()#&1>@N@std@N@__1@ST>2#T#T@vector2t0.0>@N@std@N@__1@ST>1#T@allocator1S2_#1",
+                "kind": 7,
+                "parent_name": "VectorHasher<T>",
+                "name": "operator(const std::vector<T> &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.h",
+                "line": 29,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@ArmaHasher",
+                "kind": 3,
+                "parent_name": "",
+                "name": "ArmaHasher",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.h",
+                "line": 38,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@ArmaHasher@F@operator()#&1$@N@arma@S@Row>#i#1",
+                "kind": 7,
+                "parent_name": "ArmaHasher",
+                "name": "operator(const arma::urowvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.h",
+                "line": 39,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@ArmaKeyEqual",
+                "kind": 3,
+                "parent_name": "",
+                "name": "ArmaKeyEqual",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.h",
+                "line": 48,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@ArmaKeyEqual@F@operator()#&1$@N@arma@S@Row>#i#S0_#1",
+                "kind": 7,
+                "parent_name": "ArmaKeyEqual",
+                "name": "operator(const arma::urowvec &, const arma::urowvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/aggregator.h",
+                "line": 49,
+                "column": 8,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/common.h",
+        "file_last_write": 1736027883.0,
+        "definitions": [
+            {
+                "usr": "c:common.h@116@macro@RNG_Rcpp",
+                "kind": 9,
+                "parent_name": "",
+                "name": "RNG_Rcpp",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/common.h",
+                "line": 9,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:common.h@443@macro@printf",
+                "kind": 9,
+                "parent_name": "",
+                "name": "printf",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/common.h",
+                "line": 36,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:common.h@466@macro@cout",
+                "kind": 9,
+                "parent_name": "",
+                "name": "cout",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/common.h",
+                "line": 37,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:common.h@514@macro@LTPI",
+                "kind": 9,
+                "parent_name": "",
+                "name": "LTPI",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/common.h",
+                "line": 42,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:common.h@574@macro@RTPI",
+                "kind": 9,
+                "parent_name": "",
+                "name": "RTPI",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/common.h",
+                "line": 44,
+                "column": 9,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/debug_msg.h",
+        "file_last_write": 1734889545.0,
+        "definitions": [
+            {
+                "usr": "c:debug_msg.h@396@macro@DEBUG_MSG",
+                "kind": 9,
+                "parent_name": "",
+                "name": "DEBUG_MSG",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/debug_msg.h",
+                "line": 16,
+                "column": 9,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/fitGSBCI.cpp",
+        "file_last_write": 1769304864.0,
+        "definitions": [
+            {
+                "usr": "c:fitGSBCI.cpp@F@fitGSBCI#$@N@arma@S@Col>#d#$@N@arma@S@Col>#i#&I#S2_#I#I#i#i#i#i#i#i#i#i#i#d#d#d#d#d#d#d#d#d#d#d#d#d#d#d#d#b#b#b#b#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "fitGSBCI(arma::vec, arma::uvec, int &, int &, int, int, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const double, const double, const double, const double, const double, const double, const double, const double, const double, const double, const double, double, double, double, double, double, const bool, const bool, const bool, const bool)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/fitGSBCI.cpp",
+                "line": 3,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/fitGSBCI.h",
+        "file_last_write": 1769200030.0,
+        "definitions": [
+            {
+                "usr": "c:fitGSBCI.h@T@fitOutput",
+                "kind": 8,
+                "parent_name": "",
+                "name": "fitOutput",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/fitGSBCI.h",
+                "line": 49,
+                "column": 3,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+        "file_last_write": 1736923856.0,
+        "definitions": [
+            {
+                "usr": "c:@S@rn",
+                "kind": 2,
+                "parent_name": "",
+                "name": "rn",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 27,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn",
+                "kind": 2,
+                "parent_name": "",
+                "name": "arn",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 197,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@normal#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "normal",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 205,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@uniform#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "uniform",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 206,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@chi_square#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "chi_square(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 207,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@exp#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "exp",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 208,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@log_gamma#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "log_gamma(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 209,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@gamma#d#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "gamma(double, double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 213,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@beta#d#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "beta(double, double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 234,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@discrete#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "discrete",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 238,
+                "column": 24,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@geometric#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "geometric(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 254,
+                "column": 25,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@set_wts#&$@N@std@N@__1@S@vector>#d#$@N@std@N@__1@S@allocator>#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "set_wts(std::vector<double> &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 255,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@log_dirichlet#&$@N@std@N@__1@S@vector>#d#$@N@std@N@__1@S@allocator>#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "log_dirichlet(std::vector<double> &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/rn.h",
+                "line": 261,
+                "column": 31,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+        "file_last_write": 1744487342.0,
+        "definitions": [
+            {
+                "usr": "c:@S@tree@F@nid#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "nid",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 5,
+                "column": 20,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getptr#i#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getptr(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 15,
+                "column": 20,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getpbtr#i#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getpbtr(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 30,
+                "column": 20,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@birth#i#i#i#d#i#i#i#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "birth(unsigned int, unsigned int, unsigned int, double, unsigned int, unsigned int, unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 47,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@depth#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "depth",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 82,
+                "column": 20,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@treesize#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "treesize",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 91,
+                "column": 20,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@ntype#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "ntype",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 100,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@mtype#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "mtype",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 112,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@pr#b#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "pr(bool)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 127,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@death#i#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "death(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 160,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@isnog#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "isnog",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 192,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@nnogs#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "nnogs",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 207,
+                "column": 20,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@nbots#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "nbots",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 221,
+                "column": 20,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getbots#&$@N@std@N@__1@S@vector>#*$@S@tree#$@N@std@N@__1@S@allocator>#S2_#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getbots(npv &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 234,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getsbots#&$@N@std@N@__1@S@vector>#*$@S@tree#$@N@std@N@__1@S@allocator>#S2_#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getsbots(npv &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 249,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getnogs#&$@N@std@N@__1@S@vector>#*$@S@tree#$@N@std@N@__1@S@allocator>#S2_#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getnogs(npv &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 263,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getnodes#&$@N@std@N@__1@S@vector>#*$@S@tree#$@N@std@N@__1@S@allocator>#S2_#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getnodes(npv &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 283,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getnodes#&$@N@std@N@__1@S@vector>#*1$@S@tree#$@N@std@N@__1@S@allocator>#S2_#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getnodes(cnpv &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 292,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@tonull#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "tonull",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 337,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@cp#*$@S@tree#*1S1_#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "cp(tree_p, tree_cp)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 362,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@operator=#&1$@S@tree#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "operator=(const tree &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 391,
+                "column": 13,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@operator<<#&I#&1$@S@tree#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "operator<<(int &, const tree &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 402,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@operator>>#&I#&$@S@tree#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "operator>>(int &, tree &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 420,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@birthp#*$@S@tree#i#i#d#i#i#i#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "birthp(tree_p, unsigned int, unsigned int, double, unsigned int, unsigned int, unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 486,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@deathp#*$@S@tree#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "deathp(tree_p)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 508,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@varcount#&I#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "varcount(int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 523,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getprior#&I#&1I#&1d#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getprior(int &, const int &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 532,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@ismergeable#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "ismergeable",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.cpp",
+                "line": 550,
+                "column": 12,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+        "file_last_write": 1744487342.0,
+        "definitions": [
+            {
+                "usr": "c:tree.h@T@vec_d",
+                "kind": 8,
+                "parent_name": "",
+                "name": "vec_d",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 20,
+                "column": 29,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@node_info",
+                "kind": 3,
+                "parent_name": "",
+                "name": "node_info",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 25,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree",
+                "kind": 2,
+                "parent_name": "",
+                "name": "tree",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 37,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:tree.h@S@tree@T@tree_p",
+                "kind": 8,
+                "parent_name": "",
+                "name": "tree_p",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 42,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:tree.h@S@tree@T@tree_cp",
+                "kind": 8,
+                "parent_name": "",
+                "name": "tree_cp",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 43,
+                "column": 24,
+                "hidden": false
+            },
+            {
+                "usr": "c:tree.h@S@tree@T@npv",
+                "kind": 8,
+                "parent_name": "",
+                "name": "npv",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 44,
+                "column": 32,
+                "hidden": false
+            },
+            {
+                "usr": "c:tree.h@S@tree@T@cnpv",
+                "kind": 8,
+                "parent_name": "",
+                "name": "cnpv",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 45,
+                "column": 33,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setv#i#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setv(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 57,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setc#i#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setc(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 58,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setlid#i#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setlid(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 59,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setmu#d#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setmu(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 60,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setesn#d#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setesn(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 61,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setlty#i#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setlty(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 62,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getmu#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getmu",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 64,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getv#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getv",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 65,
+                "column": 17,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getc#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getc",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 66,
+                "column": 17,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getlid#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getlid",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 67,
+                "column": 17,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getesn#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getesn",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 68,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getlty#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getlty",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 69,
+                "column": 17,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getp#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getp",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 70,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getl#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getl",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 71,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getr#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getr",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/tree.h",
+                "line": 72,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+        "file_last_write": 1760558943.0,
+        "definitions": [
+            {
+                "usr": "c:@F@find_indices#&1$@N@arma@S@Col>#i#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "find_indices(const arma::uvec &, const arma::uvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 3,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@get_ranks#&1$@N@arma@S@Col>#i#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "get_ranks(const arma::uvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 17,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@flatten#&1I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "flatten(const int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 33,
+                "column": 21,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@RowSums#&1I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "RowSums(const int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 55,
+                "column": 27,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@log_sum_exp#&I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "log_sum_exp(int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 65,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@log_sum_exp2#&I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "log_sum_exp2(int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 80,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@infoPass#&$@S@OST#&1$@S@Gradients#i#i#i#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "infoPass(OST &, const Gradients &, const unsigned int, const unsigned int, const unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 90,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@EvalLikRatio#&1$@N@arma@S@Col>#d#S0_#S0_#S0_#&1d#S2_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "EvalLikRatio(const arma::vec &, const arma::vec &, const arma::vec &, const arma::vec &, const double &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 155,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@EvalLikRatio#d#d#d#d#&1d#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "EvalLikRatio(const double, const double, const double, const double, const double &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 168,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@GraphSplitLik#&$@S@OST#&1$@S@Gradients#&1$@N@arma@S@Col>#d#&1$@N@arma@S@Col>#i#&1$@N@arma@S@Mat>#d#&1I#S10_#S10_#&I#S11_#S11_#&1d#&1i#S12_#S12_#S12_#S12_#S13_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "GraphSplitLik(OST &, const Gradients &, const arma::colvec &, const arma::ucolvec &, const arma::mat &, const int &, const int &, const int &, int &, int &, int &, const double &, const unsigned int &, const double &, const double &, const double &, const double &, const unsigned int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 180,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@SpLik#&I#&1$@N@arma@S@Col>#d#S1_#&1$@N@arma@S@Col>#i#&1I#S5_#S5_#S5_#S0_#S0_#S0_#S3_#&1d#S6_#&1i#S7_#S6_#S6_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "SpLik(int &, const arma::vec &, const arma::vec &, const arma::uvec &, const int &, const int &, const int &, const int &, int &, int &, int &, const arma::uvec &, const double &, const double &, const unsigned int &, const unsigned int &, const double &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 239,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@MeLik#&1$@N@arma@S@Col>#d#S0_#&1$@N@arma@S@Col>#i#&*$@S@tree#&1I#&1i#S8_#S8_#&1d#S9_#S9_#S9_#S9_#S9_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "MeLik(const arma::vec &, const arma::vec &, const arma::uvec &, tree::tree_p &, const int &, const unsigned int &, const unsigned int &, const unsigned int &, const double &, const double &, const double &, const double &, const double &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 282,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@MeLik#&*$@S@tree#&1I#&1i#S4_#&1d#S5_#S5_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "MeLik(tree::tree_p &, const int &, const unsigned int &, const unsigned int &, const double &, const double &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 316,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@SplitAdj#&I#&$@S@tree#&1$@N@arma@S@Col>#d#S3_#S0_#&1d#S0_#S0_#S0_#S0_#S0_#S0_#S0_#S0_#&$@N@arma@S@Col>#i#S6_#&i#S8_#&1i#S9_#S9_#S5_#S5_#S9_#S5_#S5_#S9_#S5_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "SplitAdj(int &, tree &, const arma::vec &, const arma::vec &, int &, const double &, int &, int &, int &, int &, tree::npv &, tree::npv &, int &, int &, arma::uvec &, arma::uvec &, unsigned int &, unsigned int &, const unsigned int &, const unsigned int &, const unsigned int &, const double &, const double &, const unsigned int &, const double &, const double &, const unsigned int &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 326,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@MergeAdj#&I#&$@S@tree#&1$@N@arma@S@Col>#d#S3_#S0_#S0_#S0_#S0_#S0_#S0_#S0_#S0_#S0_#&$@N@arma@S@Col>#i#S5_#&i#S7_#&1i#&1d#S9_#S8_#S9_#S9_#S8_#S9_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "MergeAdj(int &, tree &, const arma::vec &, const arma::vec &, int &, int &, int &, int &, int &, tree::npv &, tree::npv &, int &, int &, arma::uvec &, arma::uvec &, unsigned int &, unsigned int &, const unsigned int &, const double &, const double &, const unsigned int &, const double &, const double &, const unsigned int &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 534,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@MoveSelect#&I#&d#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "MoveSelect(int &, double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 716,
+                "column": 14,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@ProposeMove#&I#&1$@N@arma@S@Col>#d#S1_#&$@N@arma@S@Col>#i#S3_#&$@S@tree#S0_#&1d#S7_#S7_#S7_#&1i#S8_#S8_#S7_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "ProposeMove(int &, const arma::vec &, const arma::vec &, arma::uvec &, arma::uvec &, tree &, int &, const double &, const double &, const double &, const double &, const unsigned int &, const unsigned int &, const unsigned int &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 738,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@drmu#&$@S@tree#&1$@N@arma@S@Col>#d#S2_#&S3_#S4_#&1$@N@arma@S@Col>#i#S5_#&I#&1d#S8_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "drmu(tree &, const arma::vec &, const arma::vec &, arma::vec &, arma::vec &, const arma::uvec &, const arma::uvec &, int &, const double &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 886,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@drtausq#&1I#&d#&1d#S2_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "drtausq(const int &, double &, const double &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 914,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@drsigmasq#&1$@N@arma@S@Col>#d#S0_#&d#&1d#S3_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "drsigmasq(const arma::vec &, const arma::vec &, double &, const double &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 931,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@drmscale#&1$@N@arma@S@Col>#d#&1$@N@arma@S@Col>#i#S0_#S0_#&d#&1d#S5_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "drmscale(const arma::vec &, const arma::uvec &, const arma::vec &, const arma::vec &, double &, const double &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 939,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@drbscale#&1$@N@arma@S@Col>#d#&1$@N@arma@S@Col>#i#S0_#S0_#&d#S4_#&1d#S5_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "drbscale(const arma::vec &, const arma::uvec &, const arma::vec &, const arma::vec &, double &, double &, const double &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 949,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@draw_s#&I#S0_#&d#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "draw_s(int &, int &, double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 969,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@draw_theta0#b#&d#&I#d#d#d#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "draw_theta0(bool, double &, int &, double, double, double, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.cpp",
+                "line": 980,
+                "column": 6,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBCF/src/utilfuncs.h",
+        "file_last_write": 1751182154.0,
+        "definitions": [],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GSBart.cpp",
+        "file_last_write": 1740631066.0,
+        "definitions": [
+            {
+                "usr": "c:@F@GenGSBart#I#1i#1i#1i#I#I#I#I#1i#1i#1b#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "GenGSBart(Rcpp::NumericVector, const unsigned int, const unsigned int, const unsigned int, Rcpp::List, Rcpp::NumericVector, Rcpp::List, Rcpp::List, const unsigned int, const unsigned int, const bool, int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GSBart.cpp",
+                "line": 4,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@adj_list_from_R_list#&1I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "adj_list_from_R_list(const Rcpp::List &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GSBart.cpp",
+                "line": 96,
+                "column": 40,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@set_rng_seed#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "set_rng_seed(int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GSBart.cpp",
+                "line": 116,
+                "column": 6,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GSBart.h",
+        "file_last_write": 1740630866.0,
+        "definitions": [],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/Gradients.h",
+        "file_last_write": 1736408735.0,
+        "definitions": [
+            {
+                "usr": "c:Gradients.h@T@TaylorExpansion",
+                "kind": 8,
+                "parent_name": "",
+                "name": "TaylorExpansion",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/Gradients.h",
+                "line": 13,
+                "column": 41,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@Gradients",
+                "kind": 2,
+                "parent_name": "",
+                "name": "Gradients",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/Gradients.h",
+                "line": 15,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@Gradients@F@filter#1i#1",
+                "kind": 7,
+                "parent_name": "Gradients",
+                "name": "filter(const unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/Gradients.h",
+                "line": 110,
+                "column": 13,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GraphInfo.h",
+        "file_last_write": 1736703590.0,
+        "definitions": [
+            {
+                "usr": "c:@S@GraphInfo",
+                "kind": 2,
+                "parent_name": "",
+                "name": "GraphInfo",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GraphInfo.h",
+                "line": 12,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@GraphInfo@F@operator=#&1$@S@GraphInfo#",
+                "kind": 7,
+                "parent_name": "GraphInfo",
+                "name": "operator=(const GraphInfo &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GraphInfo.h",
+                "line": 40,
+                "column": 14,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@GraphInfo@F@operator+#&1$@S@GraphInfo#1",
+                "kind": 7,
+                "parent_name": "GraphInfo",
+                "name": "operator+(const GraphInfo &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GraphInfo.h",
+                "line": 51,
+                "column": 13,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@GraphInfo@F@operator+=#&1$@S@GraphInfo#",
+                "kind": 7,
+                "parent_name": "GraphInfo",
+                "name": "operator+=(const GraphInfo &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/GraphInfo.h",
+                "line": 61,
+                "column": 14,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+        "file_last_write": 1736452666.0,
+        "definitions": [
+            {
+                "usr": "c:@S@Vertex",
+                "kind": 2,
+                "parent_name": "",
+                "name": "Vertex",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 30,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST",
+                "kind": 2,
+                "parent_name": "",
+                "name": "OST",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 43,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@numVerts#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "numVerts",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 65,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@numRoots#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "numRoots",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 69,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@getRoots#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "getRoots",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 73,
+                "column": 36,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@isRoot#i#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "isRoot(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 77,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@numChildren#i#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "numChildren(unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 81,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@getChild#i#i#1",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "getChild(unsigned int, unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 85,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@FT@>1#TgetGraphAttr#1$@N@std@N@__cxx11@S@basic_string>#C#$@N@std@S@char_traits>#C#$@N@std@S@allocator>#C#t0.0#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "getGraphAttr(const std::string)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 117,
+                "column": 5,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@FT@>1#TaddGraphAttr#$@N@std@N@__cxx11@S@basic_string>#C#$@N@std@S@char_traits>#C#$@N@std@S@allocator>#C#t0.0#v#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "addGraphAttr(std::string, T)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 125,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@splitIndices#i#i#&$@N@arma@S@Col>#i#S0_#l#",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "splitIndices(unsigned int, unsigned int, arma::uvec &, arma::uvec &, std::size_t)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 130,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@OST@F@print#&I#",
+                "kind": 7,
+                "parent_name": "OST",
+                "name": "print(std::ostream &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/OST.h",
+                "line": 176,
+                "column": 8,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.cpp",
+        "file_last_write": 1736024619.0,
+        "definitions": [
+            {
+                "usr": "c:@FT@>2#T#TgroupBy#&1I#S0_#I#>@N@std@ST>2#T#T@pair2>@N@std@ST>2#T#T@vector2>@N@std@ST>2#T#T@vector2t0.0>@N@std@ST>1#T@allocator1S4_>@N@std@ST>1#T@allocator1S3_>@N@std@ST>2#T#T@vector2>@N@std@ST>2#T#T@vector2t0.1>@N@std@ST>1#T@allocator1S9_>@N@std@ST>1#T@allocator1S8_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "groupBy(const int &, const int &, int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.cpp",
+                "line": 5,
+                "column": 69,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@groupBy#&1$@N@arma@S@Mat>#d#&1$@N@arma@S@Mat>#i#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "groupBy(const arma::mat &, const arma::umat &, int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.cpp",
+                "line": 57,
+                "column": 23,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@groupBy#&1$@N@arma@S@Mat>#d#&1$@N@arma@S@Mat>#i#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "groupBy(const arma::mat &, const arma::umat &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.cpp",
+                "line": 91,
+                "column": 23,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.h",
+        "file_last_write": 1736024644.0,
+        "definitions": [
+            {
+                "usr": "c:@ST>1#T@VectorHasher",
+                "kind": 2,
+                "parent_name": "",
+                "name": "VectorHasher<T>",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.h",
+                "line": 28,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@ST>1#T@VectorHasher@F@operator()#&1>@N@std@ST>2#T#T@vector2t0.0>@N@std@ST>1#T@allocator1S2_#1",
+                "kind": 7,
+                "parent_name": "VectorHasher<T>",
+                "name": "operator(const std::vector<T> &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.h",
+                "line": 29,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@ArmaHasher",
+                "kind": 3,
+                "parent_name": "",
+                "name": "ArmaHasher",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.h",
+                "line": 38,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@ArmaHasher@F@operator()#&1$@N@arma@S@Row>#i#1",
+                "kind": 7,
+                "parent_name": "ArmaHasher",
+                "name": "operator(const arma::urowvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.h",
+                "line": 39,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@ArmaKeyEqual",
+                "kind": 3,
+                "parent_name": "",
+                "name": "ArmaKeyEqual",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.h",
+                "line": 48,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@ArmaKeyEqual@F@operator()#&1$@N@arma@S@Row>#i#S0_#1",
+                "kind": 7,
+                "parent_name": "ArmaKeyEqual",
+                "name": "operator(const arma::urowvec &, const arma::urowvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/aggregator.h",
+                "line": 49,
+                "column": 8,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/common.h",
+        "file_last_write": 1736027883.0,
+        "definitions": [
+            {
+                "usr": "c:common.h@116@macro@RNG_Rcpp",
+                "kind": 9,
+                "parent_name": "",
+                "name": "RNG_Rcpp",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/common.h",
+                "line": 9,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:common.h@443@macro@printf",
+                "kind": 9,
+                "parent_name": "",
+                "name": "printf",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/common.h",
+                "line": 36,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:common.h@466@macro@cout",
+                "kind": 9,
+                "parent_name": "",
+                "name": "cout",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/common.h",
+                "line": 37,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:common.h@514@macro@LTPI",
+                "kind": 9,
+                "parent_name": "",
+                "name": "LTPI",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/common.h",
+                "line": 42,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:common.h@574@macro@RTPI",
+                "kind": 9,
+                "parent_name": "",
+                "name": "RTPI",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/common.h",
+                "line": 44,
+                "column": 9,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/debug_msg.h",
+        "file_last_write": 1734889545.0,
+        "definitions": [
+            {
+                "usr": "c:debug_msg.h@396@macro@DEBUG_MSG",
+                "kind": 9,
+                "parent_name": "",
+                "name": "DEBUG_MSG",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/debug_msg.h",
+                "line": 16,
+                "column": 9,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/fitGSBart.cpp",
+        "file_last_write": 1740630802.0,
+        "definitions": [
+            {
+                "usr": "c:fitGSBart.cpp@F@fitGSBart#$@N@arma@S@Col>#d#S0_#1i#1i#1i#1i#1i#1i#1i#1d#1d#d#1d#d#1d#1b#&I#i#d#d#d#1d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "fitGSBart(arma::vec, arma::vec, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const unsigned int, const double, const double, double, const double, double, const double, const bool, int &, unsigned int, double, double, double, const double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/fitGSBart.cpp",
+                "line": 3,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/fitGSBart.h",
+        "file_last_write": 1740630809.0,
+        "definitions": [
+            {
+                "usr": "c:fitGSBart.h@T@fitOutput",
+                "kind": 8,
+                "parent_name": "",
+                "name": "fitOutput",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/fitGSBart.h",
+                "line": 32,
+                "column": 3,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+        "file_last_write": 1736923856.0,
+        "definitions": [
+            {
+                "usr": "c:@S@rn",
+                "kind": 2,
+                "parent_name": "",
+                "name": "rn",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 27,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn",
+                "kind": 2,
+                "parent_name": "",
+                "name": "arn",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 197,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@normal#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "normal",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 205,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@uniform#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "uniform",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 206,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@chi_square#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "chi_square(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 207,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@exp#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "exp",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 208,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@log_gamma#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "log_gamma(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 209,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@gamma#d#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "gamma(double, double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 213,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@beta#d#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "beta(double, double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 234,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@discrete#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "discrete",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 238,
+                "column": 24,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@geometric#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "geometric(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 254,
+                "column": 25,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@set_wts#&$@N@std@S@vector>#d#$@N@std@S@allocator>#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "set_wts(std::vector<double> &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 255,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@arn@F@log_dirichlet#&$@N@std@S@vector>#d#$@N@std@S@allocator>#d#",
+                "kind": 7,
+                "parent_name": "arn",
+                "name": "log_dirichlet(std::vector<double> &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/rn.h",
+                "line": 261,
+                "column": 31,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+        "file_last_write": 1736578020.0,
+        "definitions": [
+            {
+                "usr": "c:@S@tree@F@nid#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "nid",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 5,
+                "column": 19,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getptr#l#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getptr(std::size_t)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 15,
+                "column": 20,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getpbtr#l#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getpbtr(std::size_t)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 30,
+                "column": 20,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@birth#l#l#l#d#d#l#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "birth(std::size_t, std::size_t, std::size_t, double, double, std::size_t)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 47,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@depth#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "depth",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 82,
+                "column": 19,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@treesize#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "treesize",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 91,
+                "column": 19,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@ntype#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "ntype",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 100,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@pr#b#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "pr(bool)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 113,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@death#l#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "death(std::size_t)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 146,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@isnog#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "isnog",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 178,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@nnogs#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "nnogs",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 193,
+                "column": 19,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@nbots#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "nbots",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 207,
+                "column": 19,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getbots#&$@N@std@S@vector>#*$@S@tree#$@N@std@S@allocator>#S2_#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getbots(npv &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 220,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getnogs#&$@N@std@S@vector>#*$@S@tree#$@N@std@S@allocator>#S2_#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getnogs(npv &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 234,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getnodes#&$@N@std@S@vector>#*$@S@tree#$@N@std@S@allocator>#S2_#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getnodes(npv &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 253,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getnodes#&$@N@std@S@vector>#*1$@S@tree#$@N@std@S@allocator>#S2_#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getnodes(cnpv &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 262,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@tonull#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "tonull",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 307,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@cp#*$@S@tree#*1S1_#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "cp(tree_p, tree_cp)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 332,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@operator=#&1$@S@tree#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "operator=(const tree &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 361,
+                "column": 13,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@operator<<#&I#&1$@S@tree#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "operator<<(std::ostream &, const tree &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 372,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@operator>>#&I#&$@S@tree#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "operator>>(std::istream &, tree &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 390,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@birthp#*$@S@tree#l#l#d#d#l#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "birthp(tree_p, std::size_t, std::size_t, double, double, std::size_t)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 456,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@deathp#*$@S@tree#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "deathp(tree_p)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 476,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@varcount#&I#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "varcount(int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.cpp",
+                "line": 491,
+                "column": 12,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+        "file_last_write": 1736578018.0,
+        "definitions": [
+            {
+                "usr": "c:tree.h@T@vec_d",
+                "kind": 8,
+                "parent_name": "",
+                "name": "vec_d",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 15,
+                "column": 29,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@node_info",
+                "kind": 3,
+                "parent_name": "",
+                "name": "node_info",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 20,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree",
+                "kind": 2,
+                "parent_name": "",
+                "name": "tree",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 32,
+                "column": 7,
+                "hidden": false
+            },
+            {
+                "usr": "c:tree.h@S@tree@T@tree_p",
+                "kind": 8,
+                "parent_name": "",
+                "name": "tree_p",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 37,
+                "column": 18,
+                "hidden": false
+            },
+            {
+                "usr": "c:tree.h@S@tree@T@tree_cp",
+                "kind": 8,
+                "parent_name": "",
+                "name": "tree_cp",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 38,
+                "column": 24,
+                "hidden": false
+            },
+            {
+                "usr": "c:tree.h@S@tree@T@npv",
+                "kind": 8,
+                "parent_name": "",
+                "name": "npv",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 39,
+                "column": 32,
+                "hidden": false
+            },
+            {
+                "usr": "c:tree.h@S@tree@T@cnpv",
+                "kind": 8,
+                "parent_name": "",
+                "name": "cnpv",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 40,
+                "column": 33,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setv#l#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setv(std::size_t)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 52,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setc#l#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setc(std::size_t)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 53,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setlid#l#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setlid(std::size_t)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 54,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setmu#d#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setmu(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 55,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setgsw#d#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setgsw(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 56,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@setesn#d#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "setesn(double)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 57,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getmu#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getmu",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 59,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getv#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getv",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 60,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getc#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getc",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 61,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getlid#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getlid",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 62,
+                "column": 16,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getgsw#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getgsw",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 63,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getesn#1",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getesn",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 64,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getp#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getp",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 65,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getl#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getl",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 66,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@tree@F@getr#",
+                "kind": 7,
+                "parent_name": "tree",
+                "name": "getr",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/tree.h",
+                "line": 67,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+        "file_last_write": 1740453459.0,
+        "definitions": [
+            {
+                "usr": "c:@F@find_indices#&1$@N@arma@S@Col>#i#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "find_indices(const arma::uvec &, const arma::uvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 3,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@freqcnt#&1$@N@arma@S@Col>#i#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "freqcnt(const arma::uvec &, const arma::uvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 14,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@get_ranks#&1$@N@arma@S@Col>#i#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "get_ranks(const arma::uvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 26,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@flatten#&1I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "flatten(const int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 39,
+                "column": 21,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@addVectorsInPlace#&I#&1$@N@arma@S@Col>#d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "addVectorsInPlace(int &, const arma::vec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 52,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@getNonZeroIndices#&1$@N@arma@S@Mat>#i#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "getNonZeroIndices(const arma::umat &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 56,
+                "column": 27,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@log_sum_exp#&1$@N@arma@S@Col>#d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "log_sum_exp(const arma::vec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 63,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@log_sum_exp#&I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "log_sum_exp(int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 71,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@infoPass#&$@S@OST#&1$@S@Gradients#1i#1i#1i#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "infoPass(OST &, const Gradients &, const unsigned int, const unsigned int, const unsigned int)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 81,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@EvalLikRatio#&1$@N@arma@S@Col>#d#S0_#S0_#S0_#S0_#S0_#&1d#S2_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "EvalLikRatio(const arma::vec &, const arma::vec &, const arma::vec &, const arma::vec &, const arma::vec &, const arma::vec &, const double &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 141,
+                "column": 11,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@EvalLikRatio#&1d#S0_#S0_#S0_#S0_#S0_#S0_#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "EvalLikRatio(const double &, const double &, const double &, const double &, const double &, const double &, const double &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 155,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@GraphSplitLik#&$@S@OST#&1$@S@Gradients#&1$@N@arma@S@Col>#d#&S5_#S4_#&1$@N@arma@S@Col>#i#S4_#S4_#S4_#&I#S9_#S9_#&1i#&1d#S11_#S11_#S11_#S10_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "GraphSplitLik(OST &, const Gradients &, const arma::colvec &, arma::colvec &, const arma::colvec &, const arma::ucolvec &, const arma::colvec &, const arma::colvec &, const arma::colvec &, int &, int &, int &, const unsigned int &, const double &, const double &, const double &, const double &, const unsigned int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 165,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@SpLik#&I#&1$@N@arma@S@Mat>#d#S1_#S1_#&1$@N@arma@S@Col>#i#S0_#1i#&1$@N@arma@S@Col>#d#S0_#S0_#&S2_#&$@N@arma@S@Mat>#i#S3_#&1d#S10_#S10_#S10_#&1i#S10_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "SpLik(int &, const arma::mat &, const arma::mat &, const arma::mat &, const arma::uvec &, tree::npv &, const unsigned int, const arma::colvec &, int &, int &, arma::mat &, arma::umat &, const arma::uvec &, const double &, const double &, const double &, const double &, const unsigned int &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 228,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@MeLik#&1$@N@arma@S@Mat>#d#S0_#&S1_#&1$@N@arma@S@Col>#i#&I#&1i#S5_#&1d#S7_#S7_#S7_#S6_#S7_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "MeLik(const arma::mat &, const arma::mat &, arma::mat &, const arma::uvec &, tree::npv &, const unsigned int &, int &, const double &, const double &, const double &, const double &, const unsigned int &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 327,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@ProposeMove#&I#&1$@N@arma@S@Mat>#d#S1_#&S2_#&$@N@arma@S@Col>#i#S4_#&$@S@tree#&$@N@arma@S@Col>#d#&1i#&1d#S11_#S11_#S11_#S10_#S11_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "ProposeMove(int &, const arma::mat &, const arma::mat &, arma::mat &, arma::uvec &, arma::uvec &, tree &, arma::colvec &, const unsigned int &, const double &, const double &, const double &, const double &, const unsigned int &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 372,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@MergeIndices#&$@S@tree#&*S1_#&$@N@arma@S@Col>#i#S4_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "MergeIndices(tree &, tree::tree_p &, arma::uvec &, arma::uvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 464,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@SplitLeafNode#&I#1l#&1l#&$@S@tree#&*S3_#&$@N@arma@S@Col>#i#S6_#&1d#S8_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "SplitLeafNode(int &, const std::size_t, const std::size_t &, tree &, tree::tree_p &, arma::uvec &, arma::uvec &, const double &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 488,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@Move_select#&1I#S0_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "Move_select(const int &, const int &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 543,
+                "column": 14,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@Move_select#&1I#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "Move_select(const int &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 563,
+                "column": 14,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@Move_select#&1I#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "Move_select(const int &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 581,
+                "column": 14,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@meansq#&1$@N@arma@S@Col>#d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "meansq(const arma::vec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 600,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@rootmeansq#&1$@N@arma@S@Col>#d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "rootmeansq(const arma::vec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 604,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@meanabs#&1$@N@arma@S@Col>#d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "meanabs(const arma::vec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 608,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@accuracy#&1$@N@arma@S@Col>#i#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "accuracy(const arma::uvec &, const arma::uvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 612,
+                "column": 8,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@calGradients_gaussian#&1$@N@arma@S@Col>#d#S0_#&1d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "calGradients_gaussian(const arma::vec &, const arma::vec &, const double &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 617,
+                "column": 17,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@calGradients_binary#&1$@N@arma@S@Col>#d#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "calGradients_binary(const arma::vec &, const arma::vec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 624,
+                "column": 17,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@calGradients_var#&1$@N@arma@S@Col>#d#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "calGradients_var(const arma::vec &, const arma::vec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 631,
+                "column": 17,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@fitSummary#&I#1i#&1$@N@arma@S@Mat>#d#S1_#S1_#S1_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "fitSummary(std::ostream &, const unsigned int, const arma::mat &, const arma::mat &, const arma::mat &, const arma::mat &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 639,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@numUnique#&1I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "numUnique(const int &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 715,
+                "column": 14,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@numUnique#&1$@N@std@S@valarray>#i#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "numUnique(const std::valarray<unsigned int> &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 718,
+                "column": 14,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@numUnique#&1$@N@arma@S@Col>#i#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "numUnique(const arma::uvec &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 722,
+                "column": 14,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@drmu#&$@S@tree#&1$@N@arma@S@Mat>#d#S2_#&S3_#S4_#&1$@N@arma@S@Col>#i#S5_#&I#&1d#S8_#S8_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "drmu(tree &, const arma::mat &, const arma::mat &, arma::mat &, arma::mat &, const arma::uvec &, const arma::uvec &, int &, const double &, const double &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 726,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@drtausq#&1I#&d#&1d#S2_#S2_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "drtausq(const int &, double &, const double &, const double &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 753,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@drsigmasq#&1$@N@arma@S@Col>#d#S0_#&d#&1d#S3_#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "drsigmasq(const arma::vec &, const arma::vec &, double &, const double &, const double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 765,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@draw_s#&I#S0_#&d#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "draw_s(int &, int &, double &, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 774,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@draw_theta0#b#&d#&I#d#d#d#&$@S@rn#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "draw_theta0(bool, double &, int &, double, double, double, rn &)",
+                "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.cpp",
+                "line": 785,
+                "column": 6,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "/Users/shurenhe/Documents/R packages/GSBart/src/utilfuncs.h",
+        "file_last_write": 1740450178.0,
+        "definitions": [],
+        "hidden": false
+    }
+]

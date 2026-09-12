@@ -1,0 +1,209 @@
+#' Fit Multinomial Model via GSBart
+#'
+#' @description Fits a multinomial model using Generalized Spanning Bayesian Additive Regression Trees (GSBart).
+#'
+#' @param Y_train Numeric vector of length `n_train`, representing the training response.
+#' @param Graphs List of length `n_rounds`, where each element is a list of length `n_graphs`. Each element
+#' contains information about a Root-Oriented Spanning Tree (ROST). Typically, `n_graphs` corresponds
+#' to the number of features/parameters. Assumes all vertex IDs are 1-indexed and sequential (as generated
+#' by the \code{igraph} package).
+#'
+#' Each graph in `Graphs` includes:
+#' \itemize{
+#'   \item `root`: Numeric vector identifying the vertex ID(s) acting as the root(s) of the ROST.
+#'   \item `children`: Graph adjacency list of length equal to the number of vertices (`n_verts`). Each element
+#'     contains vertex IDs of the children of the corresponding vertex.
+#'   \item `g`: An \code{igraph} object with the following attributes:
+#'     \itemize{
+#'       \item `mesh2tr`: List of length `n_verts`, mapping each vertex to elements of the training response.
+#'       \item `mesh2ho`: (Optional) List of length `n_verts`, mapping each vertex to elements of the testing response.
+#'     }
+#'     Graph attributes include:
+#'     \itemize{
+#'       \item `tr2mesh`: Numeric vector of length `n_train`, mapping training response elements to vertices.
+#'       \item `ho2mesh`: (Optional) Numeric vector of length `n_test`, mapping testing response elements to vertices.
+#'     }
+#' }
+#' @param niter Integer, number of post-burn-in iterations.
+#' @param nburnin Integer, number of burn-in iterations.
+#' @param nkeep Integer, number of post-burn-in draws to retain. Defaults to `niter`.
+#' @param graphs_weight Numeric vector specifying the importance weight for each graph. Default is `1 / n_graphs`.
+#' @param hyperpar (Optional) List of hyperparameters. Each element is optional:
+#' \itemize{
+#'   \item `alpha`: Numeric, controls tree depth (P(split) = alpha (1 + depth)^(-beta)). Default: 0.95.
+#'   \item `beta`: Numeric, controls tree depth (P(split) = alpha (1 + depth)^(-beta)). Default: 2.
+#'   \item `a`: Numeric, shape parameter of the inverse gamma prior for leaf weight variance. Default: 5.
+#'   \item `b`: Numeric, scale parameter of the inverse gamma prior for leaf weight variance. Default: 0.5 / length(Graphs).
+#'   \item `split_eps`: Integer, the minimum cluster size must be greater than `split_eps + 1`. Default: 0.
+#'   \item `max_depth`: Integer, maximum tree depth. Default: 6.
+#'   \item `rb`: Numeric, prior probability of a split proposal. Default: 0.5.
+#'   \item `nu`: Numeric, degrees of freedom for error variance prior (Gaussian only).
+#'   \item `lambda`: Numeric, scale parameter for error variance prior (Gaussian only).
+#'   \item `mu0`: Numeric, estimated mean of predicted leaf weight.
+#'   \item `tree_iter`: Integer, maximum iterations for training each tree. Default: 15.
+#' }
+#' @param modelpar (Optional) List of model parameters. Each element is optional:
+#' \itemize{
+#'   \item `tausq`: Numeric, prior for leaf weight variance.
+#' }
+#' @param nthreads Integer, number of OpenMP threads to use. Default: 1 (sequential execution).
+#' @param verbose Logical, if TRUE, prints diagnostic information during training. Default: FALSE.
+#'
+#' @return A list containing:
+#' \itemize{
+#'   \item `prob.train`: Numeric matrix (`n_train` x `niter`), estimated probabilities P(Y = k | x_train).
+#'   \item `prob.test`: (If applicable) Numeric matrix (`n_test` x `niter`), estimated probabilities P(Y = k | x_test).
+#'   \item `prob.train.mean`: Numeric vector (`n_train`), mean estimated probabilities for training data.
+#'   \item `prob.test.mean`: (If applicable) Numeric vector (`n_test`), mean estimated probabilities for testing data.
+#'   \item `yhat.train`: Numeric vector, predicted categorical values for training data.
+#'   \item `yhat.test`: Numeric vector, predicted categorical values for testing data.
+#'   \item `tau`: List of numeric vectors (`nburnin + niter`), estimated leaf weight standard deviations.
+#'   \item `varcount`: List of matrices (`niter` x `n_graphs`), variable usage counts for decision rules.
+#'   \item `tree.draws.list`: List of character strings, sequences of decision tree splits for each category.
+#' }
+#'
+#' @export
+#'
+#' @examples
+#'\dontrun{
+#' data(sim)
+#' fitmodel = mgsbart2(sim$multi_Y, sim$Graphs, niter = 25, nburnin = 15,
+#'   graphs_weight = sim$graphs_weight, nthreads = 5, verbose=FALSE)
+#' print(mean(sim$multi_Y_ho == fitmodel$yhat.test))
+#' }
+#'
+mgsbart2 <- function(Y_train, Graphs, niter, nburnin, nkeep = nburnin, graphs_weight = rep(1/length(Graphs[1]), length(Graphs[1])),
+                  hyperpar = NULL, modelpar = NULL, nthreads = 0, verbose = FALSE){
+  cats <- sort(unique(Y_train))
+  K <- length(cats)
+  ntrees = length(Graphs)
+  pred_flag = !is.null(igraph::graph.attributes(Graphs[[1]][[1]]$g)$ho2mesh)
+  if(K<2)
+    stop("there must be at least 2 categories")
+  post <- list()
+  post$K <- K
+  post$cats <- cats
+
+  N <- length(Y_train)
+
+  post$phi.train <- matrix(nrow=niter, ncol=N*K)
+  post$prob.train <- matrix(nrow=niter, ncol=N*K)
+  post$tot.train <- matrix(0, nrow=niter, ncol=N)
+  if(pred_flag) {
+    Q <- length(igraph::graph.attributes(Graphs[[1]][[1]]$g)$ho2mesh)
+    post$phi.test <- matrix(0, nrow=niter, ncol=Q*K)
+    post$prob.test <- matrix(0, nrow=niter, ncol=Q*K)
+    post$tot.test <- matrix(0, nrow=niter, ncol=Q)
+  }
+
+  post$varcount <- as.list(1:K)
+  # post$varimp <- matrix(nrow=K, ncol=P)
+  post.list <- as.list(1:K)
+  post$tau <- as.list(1:K)
+  post$tree.draws.list <- as.list(1:K)
+  if(nthreads >= 2*K){
+    nthreads.inn = floor(nthreads/K)
+    nthreads.outer = K
+  }else{
+    nthreads.inn = 0
+    nthreads.outer = nthreads
+  }
+  InputGraphs = Graphs
+  InputGraphs = lapply(InputGraphs, function(x) {
+    lapply(x, function(y) {
+      stopifnot(length(igraph::graph.attributes(y$g)$tr2mesh) == N,
+                length(unique(do.call(c, igraph::vertex.attributes(y$g)$mesh2tr))) == N)
+      if(pred_flag){
+        tmp = list(root = y$root,
+                   children = y$children,
+                   mesh2trList = igraph::vertex.attributes(y$g)$mesh2tr,
+                   mesh2hoList = igraph::vertex.attributes(y$g)$mesh2ho,
+                   tr2mesh = igraph::graph.attributes(y$g)$tr2mesh,
+                   ho2mesh = igraph::graph.attributes(y$g)$ho2mesh)
+      }else{
+        tmp = list(root = y$root,
+                   children = y$children,
+                   mesh2trList = igraph::vertex.attributes(y$g)$mesh2tr,
+                   mesh2hoList = vector(mode = 'list', length = length(igraph::vertex.attributes(y$g)$mesh2tr)), # place holder
+                   tr2mesh = igraph::graph.attributes(y$g)$tr2mesh,
+                   ho2mesh = c(1))
+      }
+      return(tmp)})
+  })
+  # Reduce every index by 1 to make everything 0 indexed
+  InputGraphs = lapply(InputGraphs, function(x) {
+    lapply(x, function(y) {
+      list(root = y$root - 1,
+           children = unname(lapply(y$children, function(z){unname(z) - 1})),
+           mesh2trList = unname(lapply(y$mesh2trList, function(z){unname(z) - 1})),
+           mesh2hoList = unname(lapply(y$mesh2hoList, function(z){unname(z) - 1})),
+           tr2mesh = unname(y$tr2mesh - 1),
+           ho2mesh = unname(y$ho2mesh - 1))
+    })
+  })
+
+  post.list = parallel::mclapply(1:K, function(h){
+    Y_train_h = (Y_train==cats[h])*1
+    hyperpar_h = hyperpar
+    modelpar_h = modelpar
+    if(!is.null(hyperpar_h)){
+      hyperpar_h_names = names(hyperpar_h)
+      if(!("alpha" %in% hyperpar_h_names)){ hyperpar_h["alpha"] = 0.95}
+      if(!("beta" %in% hyperpar_h_names)){hyperpar_h["beta"] = 2}
+      if(!("a" %in% hyperpar_h_names)){hyperpar_h["a"] = 3}
+      if(!("b" %in% hyperpar_h_names)){hyperpar_h["b"] = 0.6}
+      if(!("split_eps" %in% hyperpar_h_names)){ hyperpar_h["split_eps"] = 0}
+      if(!("max_depth" %in% hyperpar_h_names)){ hyperpar_h["max_depth"] = 6}
+      if(!("rb" %in% hyperpar_h_names)){hyperpar_h["rb"] = 0.5}
+      if(!("mu0" %in% hyperpar_h_names)){hyperpar_h["mu0"] =  stats::qlogis(mean(Y_train_h))/ntrees}
+      if(!("tree_iter" %in% hyperpar_h_names)){hyperpar_h["tree_iter"] = 15}
+    }else{
+      hyperpar_h = list(alpha = 0.95, beta = 2, a = 3, b = 0.6, split_eps = 0, max_depth = 6, rb = 0.5, mu0 = stats::qlogis(mean(Y_train_h))/ntrees, tree_iter = 15)
+    }
+    if(!is.null(modelpar_h)){
+      modelpar_names = names(modelpar_h)
+      if(!("tausq" %in% modelpar_names)){modelpar_h["tausq"] = ((max(Y_train_h)-min(Y_train_h))/(2*2*sqrt(ntrees)))^2 }
+    }else{
+      modelpar_h = list("tausq" = ((max(Y_train_h)-min(Y_train_h))/(2*2*sqrt(ntrees)))^2)}
+
+    ret = GenGSBart(Y_train_h, niter, nburnin, nkeep, InputGraphs, graphs_weight, hyperpar_h, modelpar_h,
+                    model = 1, nthreads.inn, verbose)
+    return(ret)
+  }, mc.cores = nthreads.outer)
+  for(h in 1:K) {
+    for(i in 1:N) {
+      j <- (i-1)*K+h
+      post$phi.train[ , j] <- post.list[[h]]$phi.train[ , i]
+      post$tot.train[ , i] <-
+        post$tot.train[ , i]+exp(post$phi.train[ , j])
+      if(h==K)
+        for(j in (i-1)*K+1:K)
+          post$prob.train[ , j] <-
+        exp(post$phi.train[ , j])/post$tot.train[ , i]
+    }
+    if(pred_flag) {
+      for(i in 1:Q) {
+        j <- (i-1)*K+h
+        post$phi.test[ , j] <- post.list[[h]]$phi.test[ , i]
+        post$tot.test[ , i] <-
+          post$tot.test[ , i]+exp(post$phi.test[ , j])
+        if(h==K)
+          for(j in (i-1)*K+1:K)
+            post$prob.test[ , j] <-
+          exp(post$phi.test[ , j])/post$tot.test[ , i]
+      }
+    }
+    post$varcount[[h]] <- post.list[[h]]$varcount
+    post$tau[[h]] <- post.list[[h]]$tau
+    post$tree.draws.list[[h]] <- post.list[[h]]$tree.draws
+  }
+  post$prob.train.mean <- apply(post$prob.train, 2, mean)
+  post$yhat.train = max.col(matrix(post$prob.train.mean, ncol = K, byrow = T)) - 1
+  post$call = call
+  if(pred_flag) {
+    post$prob.test.mean <- apply(post$prob.test, 2, mean)
+    post$yhat.test = max.col(matrix(post$prob.test.mean, ncol = K, byrow = T)) - 1
+  }
+  return(post)
+}
+
